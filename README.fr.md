@@ -214,7 +214,7 @@ print(answers)   # [{'p_yes': ..., 'p_unknown': ...}, {'probs': {'none': ..., ..
 | **choix** | `What does the customer want? \| a refund, an exchange, ...` | une probabilité par option, 100 % au total |
 | **score** | `How urgent is it? #` | une probabilité par niveau (aucun, faible, modéré, élevé, ou vos propres niveaux) |
 
-Il ne connaît que le texte que vous lui fournissez. Pas d’accès à Internet, pas de mémoire, pas de génération de texte.
+Elle ne connaît que le texte que vous lui fournissez. Pas d’accès à Internet, pas de mémoire, pas de génération de texte.
 
 ---
 
@@ -257,7 +257,7 @@ Erreur de calibration de 4.0 (ECE, plus faible est préférable), sur la moitié
 
 **« Le texte ne le dit pas »** (oui / non / non indiqué, 939 questions mises de côté) : 4.0 obtient **0.963** (3.1 : 0.917), et **0.954** sur les mêmes textes avec des fautes de frappe (3.1 : 0.889). Ces textes ont aussi contribué à l’ajustement de la calibration ; il s’agit donc d’une vérification, pas d’un test indépendant.
 
-**Jeux de données publics, zéro-shot** (Amada ne les a jamais vus pendant l’entraînement : il ne reçoit que la question et les noms des options). Jev 1.14 exécuté par nos soins sur les mêmes textes :
+**Jeux de données publics, zéro-shot** (Amada ne les a jamais vus pendant l’entraînement : elle ne reçoit que la question et les noms des options). Jev 1.14 exécuté par nos soins sur les mêmes textes :
 
 | Jeu de données | Tâche | Amada 4.0 | Amada 4.0 INT4 | Amada 3.1 | Jev 1.14 |
 |---|---|:---:|:---:|:---:|:---:|
@@ -389,7 +389,7 @@ Le [site web](https://amada.devliam.com/fr) présente Amada à travers une court
 <summary><b>🙏 Crédits — qui et quoi ont permis de créer Amada</b></summary>
 <br>
 
-Amada a été **créé avec l’IA, et nous le disons clairement.**
+Amada a été **créée avec l’IA, et nous le disons clairement.**
 
 | Qui | Rôle |
 |---|---|
@@ -399,9 +399,9 @@ Amada a été **créé avec l’IA, et nous le disons clairement.**
 | **[mmBERT-base](https://huggingface.co/jhu-clsp/mmBERT-base)** (Johns Hopkins University, CLSP) | Le réseau de base d’Amada 2.0 et des versions ultérieures (MIT). |
 | **[ModernBERT-large](https://huggingface.co/answerdotai/ModernBERT-large)** (Answer.AI) | Le réseau de base d’Amada 1.0 (Apache-2.0). |
 
-**Entraîné sur :** des textes publics (Wikipedia, FineWeb-2, Project Gutenberg, rapports gouvernementaux, résumés d’articles d’arXiv et de PubMed), des jeux de données publics annotés (QuALITY, ContractNLI, Qasper, CLINC150) et des exemples synthétiques. Jamais sur les jeux de test des benchmarks.
+**Entraînée sur :** des textes publics (Wikipedia, FineWeb-2, Project Gutenberg, rapports gouvernementaux, résumés d’articles d’arXiv et de PubMed), des jeux de données publics annotés (QuALITY, ContractNLI, Qasper, CLINC150) et des exemples synthétiques. Jamais sur les jeux de test des benchmarks.
 
-**Construit avec :** [ONNX Runtime](https://onnxruntime.ai/), [Hugging Face Transformers](https://huggingface.co/docs/transformers), [Kaggle](https://www.kaggle.com/) (entraînement et benchmarks).
+**Construite avec :** [ONNX Runtime](https://onnxruntime.ai/), [Hugging Face Transformers](https://huggingface.co/docs/transformers), [Kaggle](https://www.kaggle.com/) (entraînement et benchmarks).
 
 **Retrouvez le créateur :** 🌐 [amada.devliam.com](https://amada.devliam.com/fr) · 🐙 [GitHub](https://github.com/DevLiamDb)
 
@@ -418,7 +418,7 @@ Amada a été **créé avec l’IA, et nous le disons clairement.**
 ✅ Partagez ou vendez la version originale ou vos versions modifiées
 📌 Conservez la mention de copyright (« Copyright (c) 2026 LiamDB ») et le texte de la licence avec les fichiers
 
-La licence MIT s’applique à toutes les versions d’Amada, de 1.0 à la plus récente, y compris aux copies téléchargées lorsque les poids étaient sous CC BY-NC-ND 4.0. Amada est fourni sans garantie. Les mentions de mmBERT-base (MIT) et de ModernBERT-large (Apache-2.0) figurent dans [NOTICE.md](NOTICE.md) et doivent être conservées lorsque vous partagez les fichiers. Consultez [LICENSE](LICENSE) pour connaître l’intégralité des conditions.
+La licence MIT s’applique à toutes les versions d’Amada, de 1.0 à la plus récente, y compris aux copies téléchargées lorsque les poids étaient sous CC BY-NC-ND 4.0. Amada est fournie sans garantie. Les mentions de mmBERT-base (MIT) et de ModernBERT-large (Apache-2.0) figurent dans [NOTICE.md](NOTICE.md) et doivent être conservées lorsque vous partagez les fichiers. Consultez [LICENSE](LICENSE) pour connaître l’intégralité des conditions.
 
 **Images : pas sous licence MIT.** Le logo et les GIF dans `media/` représentent le site web et restent © 2026 LiamDB, tous droits réservés. Vous pouvez les partager en indiquant le crédit « Amada by LiamDB », comme le permettent les [conditions du site web](https://amada.devliam.com/fr/terms).
 

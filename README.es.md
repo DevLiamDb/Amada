@@ -25,7 +25,7 @@
 
 **Amada le ofrece esa decisión en su propia CPU, en decenas de milisegundos, con una probabilidad en la que puede confiar.**
 
-*Creado por Liam DB — con ayuda de la IA.*
+*Creada por Liam DB — con ayuda de la IA.*
 
 [🌐 Sitio web](https://amada.devliam.com/es) · [⬇️ Descargar](https://github.com/DevLiamDb/Amada/releases/latest) · [🏠 Aplicación PinkHouse](#pinkhouse) · [📊 Comparativa](https://amada.devliam.com/es/benchmark) · [📜 Registro de cambios](CHANGELOG.md)
 
@@ -64,7 +64,7 @@ en lugar de adivinar
 </td>
 <td align="center" width="16%">
 
-**📏 Calibrado**<br>
+**📏 Calibrada**<br>
 Cuando indica 80 %,<br>acierta aproximadamente<br>
 el 80 % de las veces
 
@@ -78,8 +78,9 @@ sin internet, sin cuenta
 </td>
 <td align="center" width="16%">
 
-**⚡ Rápido**<br>
-~50 ms para una pregunta<br>corta de sí / no<br>en la CPU de un portátil*
+**⚡ Rápida**<br>
+~50 ms para una pregunta<br>corta de sí / no<br>
+en la CPU de un portátil*
 
 </td>
 <td align="center" width="16%">
@@ -343,7 +344,7 @@ text + questions ──► tokenizer ──► encoder (mmBERT-base, ONNX, CPU) 
 **¿Puedo usar Amada en una empresa o en un producto de pago?**
 Sí. Amada está bajo la licencia MIT: se permite el uso comercial. Mantenga la línea de copyright y el texto de la licencia junto con los archivos.
 
-**¿Puedo ajustarlo con fine-tuning?**
+**¿Puedo ajustarla con fine-tuning?**
 Sí, y también puede compartir o vender su versión ajustada. Mantenga el aviso de MIT (y NOTICE.md) junto con ella.
 
 **¿Qué versión debería usar?**
@@ -353,7 +354,7 @@ Sí, y también puede compartir o vender su versión ajustada. Mantenga el aviso
 Dos o más, sin un máximo fijo: el texto, la pregunta y las opciones deben caber juntas en 8,192 tokens. 3.0 y las versiones posteriores se entrenaron con listas de hasta 386 opciones.
 
 **¿Qué hardware necesito?**
-Una CPU normal. Unos 9 segundos para cargar y unos 1.4 GB de RAM después de la carga (FP32); como máximo unos 1.2 GB con INT4. Sin GPU ni conexión a internet una vez descargado.
+Una CPU normal. Unos 9 segundos para cargar y unos 1.4 GB de RAM después de la carga (FP32); como máximo unos 1.2 GB con INT4. Sin GPU ni conexión a internet una vez descargada.
 
 **¿Hay una API o una versión alojada?**
 No. Amada se ejecuta en su propio equipo.
@@ -395,9 +396,9 @@ Amada **se creó con IA, y lo decimos claramente.**
 | **[mmBERT-base](https://huggingface.co/jhu-clsp/mmBERT-base)** (Johns Hopkins University, CLSP) | La red base de Amada 2.0 y versiones posteriores (MIT). |
 | **[ModernBERT-large](https://huggingface.co/answerdotai/ModernBERT-large)** (Answer.AI) | La red base de Amada 1.0 (Apache-2.0). |
 
-**Entrenado con:** textos públicos (Wikipedia, FineWeb-2, Project Gutenberg, informes gubernamentales y resúmenes de arXiv y PubMed), conjuntos de datos públicos etiquetados (QuALITY, ContractNLI, Qasper, CLINC150) y ejemplos sintéticos. Nunca con los conjuntos de prueba de los benchmarks.
+**Entrenada con:** textos públicos (Wikipedia, FineWeb-2, Project Gutenberg, informes gubernamentales y resúmenes de arXiv y PubMed), conjuntos de datos públicos etiquetados (QuALITY, ContractNLI, Qasper, CLINC150) y ejemplos sintéticos. Nunca con los conjuntos de prueba de los benchmarks.
 
-**Desarrollado sobre:** [ONNX Runtime](https://onnxruntime.ai/), [Hugging Face Transformers](https://huggingface.co/docs/transformers), [Kaggle](https://www.kaggle.com/) (entrenamiento y benchmarks).
+**Desarrollada sobre:** [ONNX Runtime](https://onnxruntime.ai/), [Hugging Face Transformers](https://huggingface.co/docs/transformers), [Kaggle](https://www.kaggle.com/) (entrenamiento y benchmarks).
 
 **Encuentre al creador:** 🌐 [amada.devliam.com](https://amada.devliam.com/es) · 🐙 [GitHub](https://github.com/DevLiamDb)
 
@@ -409,8 +410,8 @@ Amada **se creó con IA, y lo decimos claramente.**
 
 **Amada: MIT** (pesos, `play.py`, `install.ps1` y el código de este repositorio)
 
-✅ Úselo para cualquier propósito, incluido el uso comercial
-✅ Modifíquelo, ajústelo con fine-tuning, combínelo
+✅ Úsela para cualquier propósito, incluido el uso comercial
+✅ Modifíquela, ajústela con fine-tuning, combínela
 ✅ Comparta o venda la versión original o sus versiones modificadas
 📌 Conserve la línea de derechos de autor ("Copyright (c) 2026 LiamDB") y el texto de la licencia junto con los archivos
 

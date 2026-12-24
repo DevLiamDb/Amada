@@ -129,7 +129,7 @@ Amada ist **nicht** überall besser: Jev ist beim Lesen in jeder Sprache und bei
 - **Bots und Spiele:** Ein Discord-Bot, eine Spielfigur oder eine Hausautomation, die auf Texteingaben reagiert.
 - **Kleine Rechner:** Die INT4-Version benötigt beim Laden etwa 1.2 GB RAM, danach etwa 340 MB.
 
-> ⚠️ Verwenden Sie Amada niemals für medizinische, rechtliche, finanzielle, sicherheitsrelevante oder andere wichtige Entscheidungen über echte Menschen. Es ist ein experimentelles Modell, das von einer einzelnen Person entwickelt wurde.
+> ⚠️ Verwenden Sie Amada niemals für medizinische, rechtliche, finanzielle, sicherheitsrelevante oder andere wichtige Entscheidungen über echte Menschen. Sie ist ein experimentelles Modell, das von einer einzelnen Person entwickelt wurde.
 
 ---
 
@@ -257,7 +257,7 @@ Kalibrierungsfehler von 4.0 (ECE, niedriger ist besser), bei der Hälfte der eng
 
 **„Der Text sagt es nicht“** (Ja / nein / nicht angegeben, 939 zurückgehaltene Fragen): 4.0 erreicht **0.963** (3.1: 0.917) und **0.954** bei denselben Texten mit Tippfehlern (3.1: 0.889). Diese Texte haben auch bei der Anpassung der Kalibrierung geholfen. Dies ist daher eine Überprüfung, kein unabhängiger Test.
 
-**Öffentliche Datensätze, Zero-Shot** (Amada hat sie beim Training nie gesehen: Es erhält nur die Frage und die Namen der Optionen). Jev 1.14 von uns mit denselben Texten ausgeführt:
+**Öffentliche Datensätze, Zero-Shot** (Amada hat sie beim Training nie gesehen: Sie erhält nur die Frage und die Namen der Optionen). Jev 1.14 von uns mit denselben Texten ausgeführt:
 
 | Datensatz | Aufgabe | Amada 4.0 | Amada 4.0 INT4 | Amada 3.1 | Jev 1.14 |
 |---|---|:---:|:---:|:---:|:---:|
