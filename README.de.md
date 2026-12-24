@@ -51,7 +51,7 @@
 <td align="center" width="16%">
 
 **🎯 Drei Fragetypen**<br>
-Ja / Nein, eine Option auswählen,<n>
+Ja / Nein, eine Option auswählen,<br>
 Wert auf einer Skala
 
 </td>
